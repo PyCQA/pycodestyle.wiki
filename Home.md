@@ -1,3 +1,4 @@
+Welcome to the pep8 wiki!
 
 Simple Python style checker in one Python file.
 
