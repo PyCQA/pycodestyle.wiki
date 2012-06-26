@@ -4,6 +4,8 @@ Simple Python style checker in one Python file.
 
 `pep8` is a tool to check your Python code against some of the style conventions in [PEP-8](http://www.python.org/dev/peps/pep-0008/)
 
+This is the list of [error codes](ErrorCodes) as of `pep8` version 1.3.2.
+
 
 # Related tools
 
