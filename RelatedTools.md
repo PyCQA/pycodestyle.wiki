@@ -10,12 +10,12 @@ List the known packages and tools which depend on pep8, or related to Python cod
  * Kate (March 2012) http://pypi.python.org/pypi/Kate-plugins
 
 ## Integration of `pep8` with other tools
+ * violations (Jenkins-ci) (August 2007) https://wiki.jenkins-ci.org/display/JENKINS/Violations
  * hghooks (June 2010) http://pypi.python.org/pypi/hghooks
  * flake8 (August 2010) http://pypi.python.org/pypi/flake8
  * pytest-pep8 (December 2010) http://pypi.python.org/pypi/pytest-pep8
  * pygithooks (September 2011) https://github.com/lumberlabs/pygithooks
  * tissue (nose) (October 2011) https://github.com/jkoelker/tissue
- * violations (Jenkins-ci) (August 2007) https://wiki.jenkins-ci.org/display/JENKINS/Violations
 
 ## PEP8 Fixers
  * reindent (October 2000) http://pypi.python.org/pypi/Reindent
