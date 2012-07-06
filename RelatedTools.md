@@ -28,3 +28,4 @@ Other tools related to code quality and standard compliance
  * pyflakes http://pypi.python.org/pypi/pyflakes
  * pychecker http://pychecker.sourceforge.net/
  * pylint http://pypi.python.org/pypi/pylint
+ * Python Plugin (http://docs.codehaus.org/display/SONAR/Python+Plugin) for Sonar (http://www.sonarsource.org/)
