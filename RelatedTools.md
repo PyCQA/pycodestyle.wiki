@@ -7,7 +7,7 @@ List the known packages and tools which depend on pep8, or related to Python cod
  * Emacs (February 2010) https://github.com/akaihola/flymake-python
  * Vim (January 2011) https://github.com/jbking/vim-pep8
  * SublimeText (May 2011) https://github.com/vorushin/sublimetext_python_checker
- * Kate (March 2012) http://pypi.python.org/pypi/Kate-plugins
+ * Kate (March 2012) https://github.com/goinnn/Kate-plugins
 
 ## Integration of `pep8` with other tools
  * violations (Jenkins-ci) (August 2007) https://wiki.jenkins-ci.org/display/JENKINS/Violations
@@ -28,4 +28,5 @@ Other tools related to code quality and standard compliance
  * pyflakes http://pypi.python.org/pypi/pyflakes
  * pychecker http://pychecker.sourceforge.net/
  * pylint http://pypi.python.org/pypi/pylint
+ * pysmell pypi.python.org/pypi/pysmell
  * Python Plugin (http://docs.codehaus.org/display/SONAR/Python+Plugin) for Sonar (http://www.sonarsource.org/)
