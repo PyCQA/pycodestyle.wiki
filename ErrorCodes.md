@@ -16,7 +16,7 @@ W warnings
 900 syntax error
 ```
 
-More detailed list (as of `pep8` version 1.3.2)
+More detailed list (as of `pep8` version 1.3.4+)
 ```text
 E101: indentation contains mixed spaces and tabs
 
@@ -44,10 +44,11 @@ E222: multiple spaces after operator
 E223: tab before operator
 E224: tab after operator
 E225: missing whitespace around operator
+E226*: missing optional whitespace around operator
 
 E231: missing whitespace after ','
 
-E241: multiple spaces after ','
+E241*: multiple spaces after ','
 E242: tab after ','
 
 E251: no spaces around keyword / parameter equals
@@ -95,7 +96,10 @@ W603: '<>' is deprecated, use '!='
 W604: backticks are deprecated, use 'repr()'
 ```
 
-Most errors can be listed with such one-liner:
+**(*)** In the default configuration, the checks **E226** and **E241** are ignored because they are not rules unanimously accepted, and PEP 8 don't enforce them.
+
+
+Note: most errors can be listed with such one-liner:
 
 ```bash
 python pep8.py --first --select E,W testsuite/ --format '%(code)s: %(text)s'
