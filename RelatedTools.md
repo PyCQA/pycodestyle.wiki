@@ -17,6 +17,7 @@ List the known packages and tools which depend on pep8, or related to Python cod
  * pygithooks (September 2011) https://github.com/lumberlabs/pygithooks
  * tissue (nose) (October 2011) https://github.com/jkoelker/tissue
  * unilint (June 2012) https://github.com/tkruse/unilint
+ * pep8-naming (flake8 plugin) (February 2013) https://pypi.python.org/pypi/pep8-naming
 
 ## PEP8 Fixers
  * reindent (October 2000) http://pypi.python.org/pypi/Reindent
