@@ -1,6 +1,6 @@
 # Related tools
 
-List the known packages and tools which depend on pep8, or related to Python code quality.
+List some packages and tools which depend on pep8, or related to Python code quality.
 
 ## Editors plugins
  * TextMate (March 2009) https://github.com/ppierre/python-pep8-tmbundle
@@ -8,6 +8,15 @@ List the known packages and tools which depend on pep8, or related to Python cod
  * Vim (January 2011) https://github.com/jbking/vim-pep8
  * SublimeText (May 2011) https://github.com/vorushin/sublimetext_python_checker
  * Kate (March 2012) https://github.com/goinnn/Kate-plugins
+
+and for `flake8`:
+ * TextMate (May 2011) https://github.com/rozza/python-flake8-tmbundle
+ * Emacs (July 2011) https://github.com/purcell/flymake-python-pyflakes
+ * Vim (February 2012) https://github.com/nvie/vim-flake8
+ * Vim (October 2012) https://github.com/alfredodeza/khuno.vim
+ * Gedit (October 2012) https://github.com/khertan/gedit_flake8
+ * Vim (February 2013) https://github.com/andviro/flake8-vim
+
 
 ## Integration of `pep8` with other tools
  * violations (Jenkins-ci) (August 2007) https://wiki.jenkins-ci.org/display/JENKINS/Violations
@@ -17,12 +26,17 @@ List the known packages and tools which depend on pep8, or related to Python cod
  * pygithooks (September 2011) https://github.com/lumberlabs/pygithooks
  * tissue (nose) (October 2011) https://github.com/jkoelker/tissue
  * unilint (June 2012) https://github.com/tkruse/unilint
- * pep8-naming (flake8 plugin) (February 2013) https://pypi.python.org/pypi/pep8-naming
 
-## PEP8 Fixers
+## `flake8` plugins
+ * pyflakes (September 2004) http://pypi.python.org/pypi/pyflakes
+ * mccabe (February 2013) https://pypi.python.org/pypi/mccabe
+ * pep8-naming (February 2013) https://pypi.python.org/pypi/pep8-naming
+
+## PEP8 fixers and similar
  * reindent (October 2000) http://pypi.python.org/pypi/Reindent
  * autopep8 (December 2010) https://github.com/hhatto/autopep8
  * pep8ify (March 2012) https://github.com/spulec/pep8ify
+ * autoflake (December 2012) https://github.com/myint/autoflake
 
 ## Code Analysis
 Other tools related to code quality and standard compliance
