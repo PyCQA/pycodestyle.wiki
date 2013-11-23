@@ -1,12 +1,12 @@
 # Related tools
 
-List some packages and tools which depend on pep8, or related to Python code quality.
+List some packages and tools which depend on `pep8`, or related to Python code quality.
 
-## Editors plugins
+## Editor plugins
  * TextMate (March 2009) https://github.com/ppierre/python-pep8-tmbundle
  * Emacs (February 2010) https://github.com/akaihola/flymake-python
  * Vim (January 2011) https://github.com/jbking/vim-pep8
- * SublimeText (May 2011) https://github.com/vorushin/sublimetext_python_checker
+ * Sublime Text (August 2012) https://github.com/dreadatour/Flake8Lint (`pep8`, `pyflakes`, `mccabe`) 
  * Kate (March 2012) https://github.com/goinnn/Kate-plugins
 
 and for `flake8`:
