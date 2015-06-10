@@ -43,6 +43,7 @@ and for `flake8`:
 ## Code Analysis
 Other tools related to code quality and standard compliance
 
+ * Frosted https://pypi.python.org/pypi/frosted
  * pyflakes http://pypi.python.org/pypi/pyflakes
  * pychecker http://pychecker.sourceforge.net/
  * pylint http://pypi.python.org/pypi/pylint
