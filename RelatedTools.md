@@ -38,6 +38,7 @@ and for `flake8`:
  * pep8ify (March 2012) https://github.com/spulec/pep8ify
  * autoflake (December 2012) https://github.com/myint/autoflake
  * formatter2 (November 2014) https://github.com/WoLpH/python-formatter
+ * YAPF (March 2015) https://github.com/google/yapf
 
 ## Code Analysis
 Other tools related to code quality and standard compliance
