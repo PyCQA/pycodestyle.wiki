@@ -33,6 +33,8 @@ and for `flake8`:
  * pep8-naming (February 2013) https://pypi.python.org/pypi/pep8-naming
 
 ## PEP8 fixers and similar
+
+ * isort (September 2013) https://pypi.python.org/pypi/isort
  * reindent (October 2000) http://pypi.python.org/pypi/Reindent
  * autopep8 (December 2010) https://github.com/hhatto/autopep8
  * pep8ify (March 2012) https://github.com/spulec/pep8ify
