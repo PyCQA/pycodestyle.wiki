@@ -19,6 +19,7 @@ and for `flake8`:
 
 
 ## Integration of `pycodestyle` with other tools
+
  * violations (Jenkins-ci) (August 2007) https://wiki.jenkins-ci.org/display/JENKINS/Violations
  * hghooks (June 2010) http://pypi.python.org/pypi/hghooks
  * flake8 (August 2010) http://pypi.python.org/pypi/flake8
@@ -27,7 +28,9 @@ and for `flake8`:
  * tissue (nose) (October 2011) https://github.com/jkoelker/tissue
  * unilint (June 2012) https://github.com/tkruse/unilint
 
-## `flake8` plugins
+
+## `flake8` plugins
+
  * pyflakes (September 2004) http://pypi.python.org/pypi/pyflakes
  * mccabe (February 2013) https://pypi.python.org/pypi/mccabe
  * pep8-naming (February 2013) https://pypi.python.org/pypi/pep8-naming
