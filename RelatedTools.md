@@ -1,6 +1,6 @@
 # Related tools
 
-List some packages and tools which depend on `pep8`, or related to Python code quality.
+List some packages and tools which depend on `pycodestyle`, or related to Python code quality.
 
 ## Editor plugins
  * TextMate (March 2009) https://github.com/ppierre/python-pep8-tmbundle
@@ -18,7 +18,7 @@ and for `flake8`:
  * Vim (February 2013) https://github.com/andviro/flake8-vim
 
 
-## Integration of `pep8` with other tools
+## Integration of `pycodestyle` with other tools
  * violations (Jenkins-ci) (August 2007) https://wiki.jenkins-ci.org/display/JENKINS/Violations
  * hghooks (June 2010) http://pypi.python.org/pypi/hghooks
  * flake8 (August 2010) http://pypi.python.org/pypi/flake8
