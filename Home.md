@@ -1,6 +1,6 @@
-Welcome to the pep8 wiki!
+Welcome to the pycodestyle wiki!
 
-`pep8` is a tool to check your Python code against some of the style conventions in [PEP-8](http://www.python.org/dev/peps/pep-0008/)
+`pycodestyle`(formerly pep8) is a tool to check your Python code against some of the style conventions in [PEP-8](http://www.python.org/dev/peps/pep-0008/)
 
 # [pep8 documentation](http://pep8.readthedocs.org/)
 
