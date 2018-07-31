@@ -8,6 +8,7 @@ List some packages and tools which depend on `pycodestyle`, or related to Python
  * Vim (January 2011) https://github.com/jbking/vim-pep8
  * Sublime Text (August 2012) https://github.com/dreadatour/Flake8Lint (`pep8`, `pyflakes`, `mccabe`) 
  * Kate (March 2012) https://github.com/goinnn/Kate-plugins
+ * [Spyder](https://www.spyder-ide.org/) (<2012): Pycodestyle and Pyflakes built in natively
 
 and for `flake8`:
  * TextMate (May 2011) https://github.com/rozza/python-flake8-tmbundle
