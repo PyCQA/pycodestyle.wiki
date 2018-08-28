@@ -24,7 +24,7 @@ and for `flake8`:
  * violations (Jenkins-ci) (August 2007) https://wiki.jenkins-ci.org/display/JENKINS/Violations
  * hghooks (June 2010) http://pypi.python.org/pypi/hghooks
  * flake8 (August 2010) http://pypi.python.org/pypi/flake8
- * pytest-pep8 (December 2010) http://pypi.python.org/pypi/pytest-pep8
+ * pytest-pycodestyle (December 2010) https://pypi.org/project/pytest-pycodestyle/
  * pygithooks (September 2011) https://github.com/lumberlabs/pygithooks
  * tissue (nose) (October 2011) https://github.com/jkoelker/tissue
  * unilint (June 2012) https://github.com/tkruse/unilint
